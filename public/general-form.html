@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Convidados Gerais - Raio-X Podcast</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <!-- Incluir Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://firebasestorage.googleapis.com/v0/b/raiox-podcast-forms.firebasestorage.app/o/raioxlogo.png?alt=media&token=18cc3e13-a50e-4e58-bf99-89be27f91d60" alt="Logo Raio-X Podcast" class="d-inline-block align-text-top me-2 raiox-logo">
+                Raio-X Podcast
+            </a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="text-center mb-5 fade-in">
+                    <h1 class="display-5">Formulário - Convidados Gerais</h1>
+                    <p class="lead">Sua história pode transformar vidas. Preencha com sinceridade.</p>
+                </div>
+
+                <form id="generalForm">
+                    <!-- Bloco 1 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 1 – Quem é você por trás do nome?</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="nomeCompleto" class="form-label">Nome completo <span class="required-field"></span></label>
+                                <input type="text" class="form-control" id="nomeCompleto" name="nomeCompleto" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="idade" class="form-label">Idade <span class="required-field"></span></label>
+                                <input type="number" class="form-control" id="idade" name="idade" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="jornada" class="form-label">Sua jornada até aqui <span class="required-field"></span></label>
+                                <textarea class="form-control" id="jornada" name="jornada" rows="4" required></textarea>
+                                <div class="form-text">De onde você veio? Quais lugares te moldaram? Conte um pouco sobre sua caminhada.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="apresentacao" class="form-label">Como você se apresentaria para um novo amigo? <span class="required-field"></span></label>
+                                <textarea class="form-control" id="apresentacao" name="apresentacao" rows="3" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="superpoder" class="form-label">Se você pudesse ter um superpoder no seu dia a dia, qual seria? E o que você faria com ele? <span class="required-field"></span></label>
+                                <textarea class="form-control" id="superpoder" name="superpoder" rows="2" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="memoria" class="form-label">Memória que te formou <span class="required-field"></span></label>
+                                <textarea class="form-control" id="memoria" name="memoria" rows="4" required></textarea>
+                                <div class="form-text">Existe uma lembrança da infância ou juventude que ainda ecoa em quem você é hoje?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 2 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 2 – O momento que tudo mudou</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="desafio" class="form-label">Seu grande desafio <span class="required-field"></span></label>
+                                <textarea class="form-control" id="desafio" name="desafio" rows="4" required></textarea>
+                                <div class="form-text">Conte sobre um momento difícil que marcou um antes e um depois na sua vida.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="desistir" class="form-label">Quando pensou em desistir <span class="required-field"></span></label>
+                                <textarea class="form-control" id="desistir" name="desistir" rows="4" required></textarea>
+                                <div class="form-text">Já houve um momento em que você quis "jogar a toalha"? O que, ou quem, te deu forças para continuar?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 3 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 3 – As viradas da vida</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="pontoVirada" class="form-label">Ponto de virada <span class="required-field"></span></label>
+                                <textarea class="form-control" id="pontoVirada" name="pontoVirada" rows="4" required></textarea>
+                                <div class="form-text">Qual foi aquele momento em que você olha para trás dan pensa: "Foi ali que a chave virou"?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="experiencia" class="form-label">Experiência que transcende <span class="required-field"></span></label>
+                                <textarea class="form-control" id="experiencia" name="experiencia" rows="4" required></textarea>
+                                <div class="form-text">Você já viveu algo que considera um livramento, uma cura, uma revelação, ou até mesmo um "milagre" pessoal?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="desvios" class="form-label">Aprendendo com os desvios <span class="required-field"></span></label>
+                                <textarea class="form-control" id="desvios" name="desvios" rows="4" required></textarea>
+                                <div class="form-text">Compartilhe um momento em que você se sentiu um pouco perdido no caminho. Como você buscou ajuda ou encontrou seu rumo novamente?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 4 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 4 – Seu propósito e legado</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="realizacao" class="form-label">Sua maior realização <span class="required-field"></span></label>
+                                <textarea class="form-control" id="realizacao" name="realizacao" rows="4" required></textarea>
+                                <div class="form-text">Qual projeto, decisão ou conquista te enche de orgulho e faz seu coração vibrar?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="proposito" class="form-label">Vivendo com propósito <span class="required-field"></span></label>
+                                <textarea class="form-control" id="proposito" name="proposito" rows="4" required></textarea>
+                                <div class="form-text">Houve um momento em que você sentiu que estava vivendo algo maior que você mesmo?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="valores" class="form-label">Seus valores essenciais <span class="required-field"></span></label>
+                                <textarea class="form-control" id="valores" name="valores" rows="4" required></textarea>
+                                <div class="form-text">Quais princípios são como bússolas que orientam suas escolhas hoje?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 5 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 5 – O lado humano (e divertido!)</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="momentoEngracado" class="form-label">Momento "gente como a gente" <span class="required-field"></span></label>
+                                <textarea class="form-control" id="momentoEngracado" name="momentoEngracado" rows="4" required></textarea>
+                                <div class="form-text">Conte uma situação engraçada, embaraçosa ou totalmente inesperada que você viveu.</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 6 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 6 – Olhando para frente</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label for="projetos" class="form-label">Seus projetos atuais <span class="required-field"></span></label>
+                                <textarea class="form-control" id="projetos" name="projetos" rows="4" required></textarea>
+                                <div class="form-text">No que você está investindo sua energia e seu coração hoje?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="importancia" class="form-label">Por que sua história importa <span class="required-field"></span></label>
+                                <textarea class="form-control" id="importancia" name="importancia" rows="4" required></textarea>
+                                <div class="form-text">Na sua opinião, como a sua jornada, com tudo o que você viveu, pode tocar ou inspirar outras pessoas?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco 7 -->
+                    <div class="card mb-4 form-card fade-in">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0">Bloco 7 – Finalizando com cuidado</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="form-label">Autorização de uso de imagem, voz e conteúdo <span class="required-field"></span></label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="autorizacao" id="autorizacaoSim" value="sim" required>
+                                    <label class="form-check-label" for="autorizacaoSim">
+                                        Sim, com o coração aberto!
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="autorizacao" id="autorizacaoRestricoes" value="com-restricoes">
+                                    <label class="form-check-label" for="autorizacaoRestricoes">
+                                        Sim, mas com algumas restrições
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="autorizacao" id="autorizacaoDuvidas" value="duvidas">
+                                    <label class="form-check-label" for="autorizacaoDuvidas">
+                                        Tenho dúvidas e gostaria de conversar melhor antes de confirmar
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="mb-3" id="restricoesContainer" style="display: none;">
+                                <label for="restricoes" class="form-label">Por favor, especifique as restrições:</label>
+                                <textarea class="form-control" id="restricoes" name="restricoes" rows="3"></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="contatos" class="form-label">Seus contatos <span class="required-field"></span></label>
+                                <input type="text" class="form-control" id="contatos" name="contatos" required>
+                                <div class="form-text">WhatsApp, e-mail, Instagram - como preferir.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="divulgar" class="form-label">Divulgação</label>
+                                <textarea class="form-control" id="divulgar" name="divulgar" rows="3"></textarea>
+                                <div class="form-text">Tem algum projeto, causa ou rede social que você gostaria de divulgar?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="limites" class="form-label">Limites respeitados</label>
+                                <textarea class="form-control" id="limites" name="limites" rows="3"></textarea>
+                                <div class="form-text">Existe algum assunto que você prefere não abordar, ou algum detalhe que gostaria de manter mais reservado?</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="consideracoes" class="form-label">Última palavra</label>
+                                <textarea class="form-control" id="consideracoes" name="consideracoes" rows="3"></textarea>
+                                <div class="form-text">Algo mais que seu coração quer compartilhar conosco, que não foi perguntado, mas que você sente que é importante dizer?</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                        <button type="button" class="btn btn-secondary me-md-2" onclick="window.location.href='index.html'">Voltar</button>
+                        <button type="submit" class="btn btn-primary">
+                            <span id="submitText">Enviar Formulário</span>
+                            <div id="submitSpinner" class="spinner-border spinner-border-sm d-none" role="status">
+                                <span class="visually-hidden">Enviando...</span>
+                            </div>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- Modal de sucesso -->
+<div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Formulário Enviado!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center">
+                    <i class="bi bi-check-circle-fill text-success" style="font-size: 3rem;"></i>
+                    <h4 class="mt-3">Obrigado por compartilhar sua história!</h4>
+                    <p>Entraremos em contato em breve.</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-bs-dismiss="modal" onclick="window.location.href='index.html'">Voltar ao Início</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer class="footer text-center py-3 mt-5">
+        <p>Raio-X Podcast &copy; 2025. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Incluir Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Configuração do Firebase
+        const firebaseConfig = {
+            apiKey: "SUA_FIREBASE_API_KEY",
+            authDomain: "raiox-podcast-forms.firebaseapp.com",
+            projectId: "raiox-podcast-forms",
+            storageBucket: "raiox-podcast-forms.firebasestorage.app",
+            messagingSenderId: "439004644966",
+            appId: "1:439004644966:web:e8441fd863857ea00c4fa7"
+        };
+
+        // Inicializar Firebase
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        // Mostrar/ocultar campo de restrições baseado na seleção
+        document.querySelectorAll('input[name="autorizacao"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                const restricoesContainer = document.getElementById('restricoesContainer');
+                restricoesContainer.style.display = this.value === 'com-restricoes' ? 'block' : 'none';
+                if (this.value !== 'com-restricoes') {
+                    document.getElementById('restricoes').value = '';
+                }
+            });
+        });
+
+        // Envio do formulário
+        document.getElementById('generalForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const submitText = document.getElementById('submitText');
+            const submitSpinner = document.getElementById('submitSpinner');
+            
+            submitBtn.disabled = true;
+            submitText.textContent = 'Enviando...';
+            submitSpinner.classList.remove('d-none');
+            
+            try {
+                const formData = new FormData(this);
+                const data = Object.fromEntries(formData.entries());
+                
+                // Adicionar tipo de formulário e timestamp
+                data.formType = 'general';
+                data.timestamp = new Date();
+                
+                // Salvar no Firestore
+                await db.collection('submissions').add(data);
+                
+                // Mostrar modal de sucesso
+                const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+                successModal.show();
+                
+                // Limpar formulário
+                this.reset();
+            } catch (error) {
+                console.error('Erro:', error);
+                alert('Erro ao enviar formulário. Tente novamente.');
+            } finally {
+                submitBtn.disabled = false;
+                submitText.textContent = 'Enviar Formulário';
+                submitSpinner.classList.add('d-none');
+            }
+        });
+
+        // Animar elementos ao rolar a página
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            animatedElements.forEach(element => {
+                element.style.opacity = 0;
+                element.style.transition = 'opacity 0.6s ease';
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
